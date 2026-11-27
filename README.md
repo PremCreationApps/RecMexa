@@ -58,25 +58,35 @@ Screen recording requires user approval. Protected content may prevent recording
 
 Read our Privacy Policy:
 
-https://prem-creation.blogspot.com/
+https://prem-creation.blogspot.com/p/recmexa-privacy-policy.html
 
 📥 Download
 
-Download RecMexa from the official Prem Creation website:
+[⬇️ Download RecMexa 1.0](https://github.com/PremCreationApps/RecMexa/releases/download/v1.0/RecMexa.1.0.apk)
 
-https://prem-creation.blogspot.com/
+🎬 Demo Video - RecMexa
 
-🎬 Video Demonstration
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=V2M-OmWLJf4">
+    <img
+      src="https://img.youtube.com/vi/V2M-OmWLJf4/hqdefault.jpg"
+      alt="Prem Creation Apps Store Video Demo"
+      width="600"
+    />
+  </a>
+</p>
 
-Watch the RecMexa application demonstration:
-
-[Insert YouTube Video Link]
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=V2M-OmWLJf4">
+    ▶ Watch the Video Demo on YouTube
+  </a>
+</p>
 
 🌐 Prem Creation
 
 Explore more Android applications developed by Prem Creation:
 
-https://prem-creation-apps-store.blogspot.com/
+https://premcreationapps.github.io/Prem-Creation
 
 🛠️ Developer
 
