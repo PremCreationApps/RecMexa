@@ -1,5 +1,7 @@
 🎥 RecMexa – Android Screen Recorder
 
+<p>&nbsp;</p><div class="separator" style="clear: both; text-align: center;"><a href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB7o_siEQBdV1fJt9UhTmXE4XOkpk4oUdUGI-0UsfRTVCKu8TyZ4rruO2IDsTGjKwMDEvVw0mN2jI2QcDKgXkxZrmWHd2aEgiYiXyeoTtRJyksbuDbJ7pNLw6XRhZaUzSSn1xmaH1nrTuR8_wmF-IvljZZKw6W0snrAdfWLyuz6BrD_Q/s1600/14337.png" imageanchor="1" style="margin-left: 1em; margin-right: 1em;"><img border="0" data-original-height="1024" data-original-width="1536" height="266" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB7o_siEQBdV1fJt9UhTmXE4XOkpk4oUdUGI-0UsfRTVCKu8TyZ4rruO2IDsTGjKwMDEvVw0mN2jI2QcDKgXkxZrmWHd2aEgiYiXyeoTtRJyksbuDbJ7pNLw6XRhZaUzSSn1xmaH1nrTuR8_wmF-IvljZZKw6W0snrAdfWLyuz6BrD_Q/s1600/14337.png" width="400" /></a></div><br /><p></p>
+
 RecMexa is a screen recording application developed by Prem Creation for compatible Android smartphones and Android TV devices.
 
 Capture screen activities, create tutorials, record app demonstrations and capture supported gameplay with a convenient recording experience.
