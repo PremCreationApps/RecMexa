@@ -1,2 +1,95 @@
-# RecMexa
-RecMexa is a screen recording app for Android phones and Android TV. Capture tutorials, gameplay and supported screen activities. Developed by Prem Creation.
+🎥 RecMexa – Android Screen Recorder
+
+RecMexa is a screen recording application developed by Prem Creation for compatible Android smartphones and Android TV devices.
+
+Capture screen activities, create tutorials, record app demonstrations and capture supported gameplay with a convenient recording experience.
+
+📱 Application Overview
+
+- App Name: RecMexa
+- Developer: Prem Creation
+- Category: Tools
+- Platform: Android Phone & Android TV
+- Package Name: "com.premcreation.recmexa"
+
+✨ Key Features
+
+- 📱 Android Phone Screen Recording
+- 📺 Android TV Screen Recording
+- ⏺️ Easy Start and Stop Controls
+- ⏸️ Recording Session Management
+- 🎙️ Microphone Audio Recording (where supported)
+- 💾 Save Recorded Videos
+- 📤 Share Saved Recordings
+- 🎮 Capture Supported Gameplay
+- 📚 Record Tutorials and App Demonstrations
+
+📺 Supported Platforms
+
+- Android smartphones
+- Android tablets
+- Compatible Android TV devices
+- Compatible Google TV devices
+
+Actual recording capabilities depend on Android version, hardware and system restrictions.
+
+🚀 How to Use
+
+1. Install RecMexa on your compatible Android device.
+2. Open the application.
+3. Grant the required permissions.
+4. Select available recording preferences.
+5. Start screen recording.
+6. Stop recording when finished.
+7. Access your saved video recordings.
+
+🔐 Permissions and Privacy
+
+RecMexa may require:
+
+- Screen capture permission through Android MediaProjection.
+- Microphone permission when microphone audio recording is enabled.
+- Media or storage access where required.
+- Notification permission where applicable.
+
+Screen recording requires user approval. Protected content may prevent recording.
+
+Read our Privacy Policy:
+
+https://prem-creation.blogspot.com/
+
+📥 Download
+
+Download RecMexa from the official Prem Creation website:
+
+https://prem-creation.blogspot.com/
+
+🎬 Video Demonstration
+
+Watch the RecMexa application demonstration:
+
+[Insert YouTube Video Link]
+
+🌐 Prem Creation
+
+Explore more Android applications developed by Prem Creation:
+
+https://prem-creation-apps-store.blogspot.com/
+
+🛠️ Developer
+
+Prem Creation
+
+Building useful Android applications with simple and convenient experiences.
+
+📄 License
+
+Copyright © Prem Creation.
+
+All rights reserved unless otherwise specified. This repository does not grant permission to redistribute or modify proprietary application binaries.
+
+---
+
+RecMexa – Record. Save. Share.
+
+Made with ❤️ by Prem Creation.
