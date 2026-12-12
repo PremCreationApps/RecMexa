@@ -58,7 +58,7 @@ Screen recording requires user approval. Protected content may prevent recording
 
 Read our Privacy Policy:
 
-https://prem-creation.blogspot.com/p/recmexa-privacy-policy.html
+https://prem-creation-apps-store.blogspot.com/p/recmexa-privacy-policy.html
 
 📥 Download
 
