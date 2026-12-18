@@ -62,7 +62,7 @@ https://prem-creation-apps-store.blogspot.com/p/recmexa-privacy-policy.html
 
 📥 Download
 
-[⬇️ Download RecMexa 1.0](https://github.com/PremCreationApps/RecMexa/releases/download/v1.0/RecMexa.1.0.apk)
+[⬇️ Download RecMexa 1.0](https://github.com/PremCreationApps/RecMexa/releases/download/v1.0.1/RecMexa.1.0.1.apk)
 
 
 🎬 Demo Video - RecMexa
